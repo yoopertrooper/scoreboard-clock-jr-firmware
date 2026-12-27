@@ -1,1 +1,6 @@
-{"version":0,"bin":"","sha256":"","sig":""}
+{
+  "version": 1,
+  "bin": "firmware-v1.bin",
+  "sha256": "74a6042f77aaa1a1eaaa167cc9c8dca1457fa86ea10f7c4e8a552f395762b2f5",
+  "sig": "epmmWChICydtEuGBAYdUTKDzCd8C+SchF7MCKfY4t+kqJqlg+thR/lXDjod+GuplWsHg2Zx0XIRJlDRrmeTomabtBeudG88fhF5kwAkqO5aKnvNep5Nj2eURNSmrIqwirCNphaY7G7+ZWGIJ90XaSYxn7q8FQL4eydT35Ox67S3KUD1sUPFwotJMosZ1OLO0i8wFSlWwo8GlMdfNGaJ9FH20eVyez58amOJN4RqJBQcwDpmSOskoVQP/9UySd4DhKJXxc7pf/jWXKk8Mcxk78XX3l5l9VoRa5uyy14HJq2If3cZ+yoizupLNVXeF8pAFlrLcSfaLjqRYJW77zO6NMA=="
+}
